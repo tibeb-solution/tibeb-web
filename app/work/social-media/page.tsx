@@ -20,9 +20,60 @@ export default function SocialMediaWorkPage() {
         <h1 id="social-work-title">Social media work</h1>
         <p className="portfolio-lede">A collection of strategic content, motion, and campaign work built to make brands feel clear, current, and memorable.</p>
         <div className="portfolio-grid">
-          <article className="portfolio-card portfolio-card-wide"><div className="portfolio-visual">Campaign project visual</div><p>Social media management</p><h2>Campaign project title</h2><span>Project details coming soon</span></article>
-          <article className="portfolio-card"><div className="portfolio-visual">Motion project visual</div><p>Motion graphics</p><h2>Motion project title</h2><span>Project details coming soon</span></article>
-          <article className="portfolio-card"><div className="portfolio-visual">Video project visual</div><p>Video editing</p><h2>Video project title</h2><span>Project details coming soon</span></article>
+          <article className="social-showcase">
+            <div className="social-player">
+              <iframe
+                src="https://www.tiktok.com/player/v1/7650555374302432520?autoplay=1&muted=1&description=1&music_info=1&loop=1"
+                title="Atlantic Trading PLC TikTok video"
+                allow="autoplay; fullscreen"
+                allowFullScreen
+              />
+            </div>
+            <div className="social-showcase-content">
+              <div className="social-profile">
+                <span className="social-profile-mark" aria-hidden="true">AT</span>
+                <div>
+                  <p className="social-profile-label">Featured profile</p>
+                  <a href="https://www.tiktok.com/@atlantic.trading" target="_blank" rel="noreferrer">
+                    Atlantic Trading PLC <span aria-hidden="true">↗</span>
+                  </a>
+                </div>
+              </div>
+              <p className="social-type">Social media management</p>
+              <h2>Sales-driven engagement</h2>
+              <p className="social-description">A short-form content piece created to support stronger product attention, audience interaction, and sales-focused engagement.</p>
+              <a className="social-profile-link" href="https://www.tiktok.com/@atlantic.trading" target="_blank" rel="noreferrer">
+                View TikTok profile <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+          <article className="social-showcase">
+            <div className="social-player">
+              <iframe
+                src="https://www.tiktok.com/player/v1/7639706805068664072?autoplay=1&muted=1&description=1&music_info=1&loop=1"
+                title="Yidnekachew Tesema Gardening TikTok video"
+                allow="autoplay; fullscreen"
+                allowFullScreen
+              />
+            </div>
+            <div className="social-showcase-content">
+              <div className="social-profile">
+                <span className="social-profile-mark" aria-hidden="true">YT</span>
+                <div>
+                  <p className="social-profile-label">Featured profile</p>
+                  <a href="https://www.tiktok.com/@yidenkachew.garde" target="_blank" rel="noreferrer">
+                    Yidnekachew Tesema Gardening <span aria-hidden="true">↗</span>
+                  </a>
+                </div>
+              </div>
+              <p className="social-type">Social media management</p>
+              <h2>Greener spaces, better living</h2>
+              <p className="social-description">Content created for a company dedicated to gardening, green spaces, and terrace work—showing how thoughtful outdoor design can transform everyday environments.</p>
+              <a className="social-profile-link" href="https://www.tiktok.com/@yidenkachew.garde" target="_blank" rel="noreferrer">
+                View TikTok profile <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
         </div>
       </section>
     </main>

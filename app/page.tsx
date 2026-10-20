@@ -1,20 +1,3 @@
-function NetworkGraphic() {
-  return (
-    <div className="network" aria-hidden="true">
-      <span className="network-line line-one" />
-      <span className="network-line line-two" />
-      <span className="network-line line-three" />
-      <span className="network-line line-four" />
-      <span className="network-node node-one" />
-      <span className="network-node node-two" />
-      <span className="network-node node-three" />
-      <span className="network-node node-four" />
-      <span className="network-node node-five" />
-      <span className="network-core" />
-    </div>
-  );
-}
-
 function TibebLogo() {
   return (
     <svg className="logo-icon" viewBox="0 0 80 90" role="img" aria-label="Tibeb Solutions logo">
@@ -33,7 +16,6 @@ export default function Home() {
     <main>
       <section className="hero" id="home">
         <div className="hero-card">
-          <NetworkGraphic />
           <header className="site-header">
             <a className="brand" href="#home" aria-label="Tibeb Solutions home">
               <TibebLogo />
@@ -179,23 +161,34 @@ export default function Home() {
         <div className="work-heading">
           <p className="section-label">Portfolio</p>
           <h2 id="work-title">Selected work</h2>
-          <p>A selection of website builds and social media work. Project details and visuals will be added here.</p>
+          <p>A selection of software systems and social media work built to make businesses clearer, sharper, and easier to grow.</p>
         </div>
         <div className="work-grid">
           <article className="work-card work-card-featured">
-            <div className="work-media"><span>Website project</span></div>
+            <div className="work-media work-media-image">
+              <img src="/projects/addis-hospitality-home.png" alt="Addis Hospitality website homepage" />
+            </div>
             <div className="work-card-copy">
-              <p className="work-type">Website development</p>
-              <h3>Website project title</h3>
-              <p>Project description and outcome coming soon.</p>
+              <p className="work-type">Software / Recruitment platform</p>
+              <h3>Addis Hospitality</h3>
+              <p>A platform designed to simplify the job-seeking and hiring process through secure, multi-user access.</p>
+              <a className="work-more-link" href="/work/software">More software work <span aria-hidden="true">↗</span></a>
             </div>
           </article>
           <article className="work-card">
-            <div className="work-media"><span>Social media project</span></div>
+            <div className="work-media work-media-video">
+              <iframe
+                src="https://www.tiktok.com/player/v1/7650555374302432520?autoplay=1&muted=1&description=0&music_info=0&loop=1"
+                title="Atlantic Trading PLC TikTok video"
+                allow="autoplay; fullscreen"
+                allowFullScreen
+              />
+            </div>
             <div className="work-card-copy">
               <p className="work-type">Social media management</p>
-              <h3>Social media project title</h3>
-              <p>Campaign details, content, and results coming soon.</p>
+              <h3>Atlantic Trading PLC</h3>
+              <p>Short-form content created for sales-driven audience engagement.</p>
+              <a className="work-more-link" href="/work/social-media">More social media work <span aria-hidden="true">↗</span></a>
             </div>
           </article>
         </div>
