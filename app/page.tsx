@@ -1,16 +1,3 @@
-function TibebLogo() {
-  return (
-    <svg className="logo-icon" viewBox="0 0 80 90" role="img" aria-label="Tibeb Solutions logo">
-      <path d="M16 38a26 26 0 0 1 47-12" />
-      <path d="M61 19l3 12-11-5" />
-      <path className="logo-gear" d="M36 23v-5m0 33v-5m-15-11h-5m35 0h-5m-4-11 4-4m-23 27-4 4m0-31 4 4m23 23 4 4" />
-      <circle className="logo-gear" cx="36" cy="34" r="10" />
-      <path d="M19 47h35c0 12-6 16-10 20v9H29v-9c-4-4-10-8-10-20Z" />
-      <path d="M29 76h15m-13 6h11m-8-35v15m0 0h5m-5 0v-15" />
-    </svg>
-  );
-}
-
 export default function Home() {
   return (
     <main>
@@ -18,8 +5,7 @@ export default function Home() {
         <div className="hero-card">
           <header className="site-header">
             <a className="brand" href="#home" aria-label="Tibeb Solutions home">
-              <TibebLogo />
-              <span className="brand-copy">Tibeb Solutions</span>
+              <img className="brand-logo" src="/tibeb-logo.png" alt="Tibeb Solutions" />
             </a>
             <nav aria-label="Main navigation">
               <a href="#about">About</a>
@@ -197,7 +183,12 @@ export default function Home() {
       <footer className="site-footer">
         <div className="footer-main">
           <div className="footer-brand">
-            <p className="footer-title">Tibeb Solutions</p>
+            <p className="footer-title footer-brand-title">
+              <span className="footer-brand-icon-wrap" aria-hidden="true">
+                <img className="footer-brand-icon" src="/tibeb-icon.png" alt="" />
+              </span>
+              <span>Tibeb Solutions</span>
+            </p>
             <p>We build premium software systems and content pipelines that help businesses grow with clarity, consistency, and trust.</p>
             <div className="footer-contact-links">
               <a href="mailto:tibebsolution55@gmail.com">tibebsolution55@gmail.com</a>
