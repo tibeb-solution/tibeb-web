@@ -64,11 +64,8 @@ small { font-size: .750rem; }
   top: 38px;
   z-index: 2;
 }
-.brand { align-items: center; display: flex; gap: 10px; }
-.logo-icon { fill: none; height: 47px; stroke: var(--primary); stroke-linecap: round; stroke-linejoin: round; stroke-width: 2.6; width: 42px; }
-.logo-icon .logo-gear { stroke-width: 3.2; }
-.brand-copy { font-size: 12px; font-weight: 800; letter-spacing: .02em; line-height: .95; text-transform: uppercase; }
-.brand-copy small { color: var(--primary); display: block; font-family: Georgia, serif; font-size: 8px; font-style: italic; font-weight: 400; letter-spacing: 0; margin-top: 5px; text-transform: none; }
+.brand { align-items: center; display: flex; }
+.brand-logo { display: block; height: auto; width: 151px; }
 nav { align-items: center; display: flex; gap: clamp(18px, 3vw, 48px); }
 nav a { color: rgba(247,248,244,.68); font-family: "Manrope", sans-serif; font-size: 13px; font-weight: 400; text-transform: uppercase; }
 nav a:hover, nav a:focus-visible { color: var(--cream); }
@@ -156,7 +153,8 @@ h1 span { color: var(--primary); display: block; margin-left: 17%; }
 .project-placeholder > div:last-child > p:last-child { color: rgba(247,248,244,.58); font-family: "Manrope", sans-serif; font-size: 14px; line-height: 1.6; margin: 11px 0 0; }
 .portfolio-page { background: #fff; color: var(--text); min-height: 100vh; }
 .portfolio-header { align-items: center; border-bottom: 1px solid #e7e9e5; display: flex; justify-content: space-between; margin: 0 auto; max-width: 1280px; padding: 28px 8%; }
-.portfolio-brand { align-items: center; color: var(--dark); display: flex; font-family: "Manrope", sans-serif; font-size: 15px; font-weight: 700; gap: 9px; }
+.portfolio-brand { align-items: center; color: var(--dark); display: flex; }
+.page-brand-logo { display: block; height: auto; width: 151px; }
 .portfolio-header > div { display: flex; gap: 20px; }
 .portfolio-header > div a { color: #667068; font-family: "Manrope", sans-serif; font-size: 13px; }
 .portfolio-content { margin: 0 auto; max-width: 1280px; padding: 92px 8% 130px; }
@@ -211,9 +209,13 @@ h1 span { color: var(--primary); display: block; margin-left: 17%; }
 .portfolio-details blockquote { border-left: 2px solid var(--primary); color: var(--dark) !important; font-size: 15px !important; font-weight: 600; margin: 0; padding-left: 15px; }
 .contact-page { background: var(--background); min-height: 100vh; }
 .contact-page-header { align-items: center; display: flex; justify-content: space-between; margin: 0 auto; max-width: 1280px; padding: 28px 8%; }
-.contact-page-brand { align-items: center; color: var(--dark); display: flex; font-family: "Manrope", sans-serif; font-size: 14px; font-weight: 700; gap: 9px; }
-.contact-logo { fill: none; height: 38px; stroke: var(--primary); stroke-linecap: round; stroke-linejoin: round; stroke-width: 2.6; width: 34px; }
-.contact-logo .logo-gear { stroke-width: 3.2; }
+.contact-page-brand { align-items: center; color: var(--dark); display: flex; }
+.footer-brand-title { align-items: center; display: flex; gap: 9px; }
+.footer-brand-icon-wrap { display: block; height: 28px; position: relative; width: 23px; }
+.footer-brand-icon { display: block; height: 28px; object-fit: contain; width: 23px; }
+.footer-brand-icon-wrap::before, .footer-brand-icon-wrap::after { background: #000; border-radius: 50%; content: ""; display: block; position: absolute; z-index: 1; }
+.footer-brand-icon-wrap::before { height: 7px; left: 11px; top: 12px; width: 5px; }
+.footer-brand-icon-wrap::after { height: 4px; left: 18px; top: 14px; width: 3px; }
 .back-home { color: #667068; font-family: "Manrope", sans-serif; font-size: 13px; }
 .back-home:hover { color: var(--dark); }
 .contact-section { background: var(--background); padding: 60px 8% 90px; }
@@ -246,6 +248,7 @@ h1 span { color: var(--primary); display: block; margin-left: 17%; }
 
 @media (max-width: 700px) {
   .site-header { top: 25px; }
+  .brand-logo, .page-brand-logo { width: 126px; }
   nav { gap: 12px; }
   nav a:not(.contact-link) { display: none; }
   nav .work-menu { display: none; }
