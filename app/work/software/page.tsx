@@ -3,7 +3,7 @@ export default function SoftwareWorkPage() {
     <main className="portfolio-page">
       <header className="portfolio-header">
         <a className="portfolio-brand" href="/" aria-label="Tibeb Solutions home">
-          <img className="page-brand-logo" src="/tibeb-portfolio-logo.png" alt="Tibeb Solutions" />
+          <img className="page-brand-logo" src="/tibeb-portfolio-logo.png?v=white-cutouts" alt="Tibeb Solutions" />
         </a>
         <div><a href="/">Back to home</a></div>
       </header>
