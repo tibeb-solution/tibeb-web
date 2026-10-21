@@ -208,7 +208,7 @@ export default function Home() {
         </div>
         <div className="footer-bottom">
           <span>Copyright &copy; 2026 Tibeb Solutions. All rights reserved.</span>
-          <div><a href="#privacy">Privacy Policy</a><a href="#terms">Terms</a></div>
+          <div><a href="/privacy">Privacy Policy</a><a href="/terms">Terms</a></div>
         </div>
       </footer>
     </main>
