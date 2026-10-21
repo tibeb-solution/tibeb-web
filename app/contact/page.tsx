@@ -3,7 +3,7 @@ export default function ContactPage() {
     <main className="contact-page">
       <header className="contact-page-header">
         <a className="contact-page-brand" href="/" aria-label="Tibeb Solutions home">
-          <img className="page-brand-logo" src="/tibeb-logo.png" alt="Tibeb Solutions" />
+          <img className="page-brand-logo" src="/tibeb-contact-logo.png?v=transparent-cutouts" alt="Tibeb Solutions" />
         </a>
         <a className="back-home" href="/">&larr; Back to home</a>
       </header>
