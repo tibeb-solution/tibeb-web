@@ -185,7 +185,7 @@ export default function Home() {
           <div className="footer-brand">
             <p className="footer-title footer-brand-title">
               <span className="footer-brand-icon-wrap" aria-hidden="true">
-                <img className="footer-brand-icon" src="/tibeb-icon.png" alt="" />
+                <img className="footer-brand-icon" src="/tibeb-footer-icon.png" alt="" />
               </span>
               <span>Tibeb Solutions</span>
             </p>

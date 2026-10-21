@@ -213,9 +213,6 @@ h1 span { color: var(--primary); display: block; margin-left: 17%; }
 .footer-brand-title { align-items: center; display: flex; gap: 9px; }
 .footer-brand-icon-wrap { display: block; height: 28px; position: relative; width: 23px; }
 .footer-brand-icon { display: block; height: 28px; object-fit: contain; width: 23px; }
-.footer-brand-icon-wrap::before, .footer-brand-icon-wrap::after { background: #000; border-radius: 50%; content: ""; display: block; position: absolute; z-index: 1; }
-.footer-brand-icon-wrap::before { height: 7px; left: 11px; top: 12px; width: 5px; }
-.footer-brand-icon-wrap::after { height: 4px; left: 18px; top: 14px; width: 3px; }
 .back-home { color: #667068; font-family: "Manrope", sans-serif; font-size: 13px; }
 .back-home:hover { color: var(--dark); }
 .contact-section { background: var(--background); padding: 60px 8% 90px; }
