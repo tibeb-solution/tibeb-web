@@ -1,3 +1,5 @@
+import TikTokPlayer from "../../tiktok-player";
+
 export default function SocialMediaWorkPage() {
   return (
     <main className="portfolio-page">
@@ -14,12 +16,7 @@ export default function SocialMediaWorkPage() {
         <div className="portfolio-grid">
           <article className="social-showcase">
             <div className="social-player">
-              <iframe
-                src="https://www.tiktok.com/player/v1/7650555374302432520?autoplay=1&muted=1&description=1&music_info=1&loop=1"
-                title="Atlantic Trading PLC TikTok video"
-                allow="autoplay; fullscreen"
-                allowFullScreen
-              />
+              <TikTokPlayer videoId="7650555374302432520" title="Atlantic Trading PLC TikTok video" />
             </div>
             <div className="social-showcase-content">
               <div className="social-profile">
@@ -41,12 +38,7 @@ export default function SocialMediaWorkPage() {
           </article>
           <article className="social-showcase">
             <div className="social-player">
-              <iframe
-                src="https://www.tiktok.com/player/v1/7639706805068664072?autoplay=1&muted=1&description=1&music_info=1&loop=1"
-                title="Yidnekachew Tesema Gardening TikTok video"
-                allow="autoplay; fullscreen"
-                allowFullScreen
-              />
+              <TikTokPlayer videoId="7639706805068664072" title="Yidnekachew Tesema Gardening TikTok video" />
             </div>
             <div className="social-showcase-content">
               <div className="social-profile">
@@ -63,6 +55,28 @@ export default function SocialMediaWorkPage() {
               <p className="social-description">Content created for a company dedicated to gardening, green spaces, and terrace work—showing how thoughtful outdoor design can transform everyday environments.</p>
               <a className="social-profile-link" href="https://www.tiktok.com/@yidenkachew.garde" target="_blank" rel="noreferrer">
                 View TikTok profile <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+          <article className="social-showcase">
+            <div className="social-player">
+              <TikTokPlayer videoId="7691372506678070580" title="Empower Abilities for Youth and Children TikTok video" />
+            </div>
+            <div className="social-showcase-content">
+              <div className="social-profile">
+                <span className="social-profile-mark social-profile-mark-empower" aria-hidden="true">EA</span>
+                <div>
+                  <p className="social-profile-label">Featured organization</p>
+                  <a href="https://vt.tiktok.com/ZSgPKghB9/" target="_blank" rel="noreferrer">
+                    Empower Abilities for Youth and Children <span aria-hidden="true">↗</span>
+                  </a>
+                </div>
+              </div>
+              <p className="social-type">NGO social media</p>
+              <h2>Stories that empower the next generation</h2>
+              <p className="social-description">Purposeful social media work for an NGO helping youth and children, shaped to make its mission easier to understand, share, and support.</p>
+              <a className="social-profile-link" href="https://vt.tiktok.com/ZSgPKghB9/" target="_blank" rel="noreferrer">
+                View TikTok story <span aria-hidden="true">↗</span>
               </a>
             </div>
           </article>

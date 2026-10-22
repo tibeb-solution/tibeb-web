@@ -1,3 +1,5 @@
+import TikTokPlayer from "./tiktok-player";
+
 export default function Home() {
   return (
     <main>
@@ -164,12 +166,7 @@ export default function Home() {
           </article>
           <article className="work-card">
             <div className="work-media work-media-video">
-              <iframe
-                src="https://www.tiktok.com/player/v1/7650555374302432520?autoplay=1&muted=1&description=0&music_info=0&loop=1"
-                title="Atlantic Trading PLC TikTok video"
-                allow="autoplay; fullscreen"
-                allowFullScreen
-              />
+              <TikTokPlayer videoId="7650555374302432520" title="Atlantic Trading PLC TikTok video" description="0" musicInfo="0" />
             </div>
             <div className="work-card-copy">
               <p className="work-type">Social media management</p>
