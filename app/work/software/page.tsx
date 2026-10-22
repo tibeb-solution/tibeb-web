@@ -113,6 +113,43 @@ export default function SoftwareWorkPage() {
               </div>
             </details>
           </article>
+          <article className="portfolio-card portfolio-card-standard">
+            <div className="portfolio-visual portfolio-visual-image">
+              <img src="/projects/asset-counting.png" alt="Asset Counting restaurant asset management login screen" />
+            </div>
+            <div className="portfolio-card-content">
+              <p>Restaurant operations / Asset management</p>
+              <h2>Asset Counting</h2>
+              <span>A restaurant asset management system that helps teams track fixed assets, monitor branch performance, and manage access from one workspace.</span>
+              <ul className="portfolio-features">
+                <li>Fixed-asset tracking</li>
+                <li>Branch performance</li>
+                <li>User account control</li>
+                <li>Admin workspace</li>
+              </ul>
+              <div className="portfolio-project-actions">
+                <span className="portfolio-status">Live project</span>
+                <a href="https://asset-tracking-system-sdul.vercel.app/" target="_blank" rel="noreferrer">View live system <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+            <details className="portfolio-details">
+              <summary>Read more <span aria-hidden="true">+</span></summary>
+              <div className="portfolio-details-content">
+                <div>
+                  <p className="portfolio-details-label">What it does</p>
+                  <p>Asset Counting gives restaurant teams a central place to record and control fixed assets, keeping important information organized across branches.</p>
+                </div>
+                <div>
+                  <p className="portfolio-details-label">Built for</p>
+                  <p>Restaurant owners, managers, and operations teams responsible for equipment, furniture, and other fixed assets across one or more locations.</p>
+                </div>
+                <div>
+                  <p className="portfolio-details-label">Core experience</p>
+                  <p>Track inventory, review branch performance, and hand out user accounts from one secure admin workspace.</p>
+                </div>
+              </div>
+            </details>
+          </article>
         </div>
       </section>
     </main>

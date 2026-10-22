@@ -17,6 +17,7 @@ export default function Home() {
                   <a href="/work/social-media">Social Media</a>
                 </div>
               </div>
+              <a className="founders-link" href="/founders">Founders</a>
               <a className="contact-link" href="/contact">Contact Us <span>&rarr;</span></a>
             </nav>
           </header>
