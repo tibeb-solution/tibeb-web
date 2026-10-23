@@ -8,9 +8,9 @@ export default function ThemeToggle() {
   const [theme, setTheme] = useState<Theme>("light");
 
   useEffect(() => {
-    const savedTheme = window.localStorage.getItem("tibeb-theme") as Theme | null;
+    const savedTheme = window.localStorage.getItem("tibeb-theme");
     const preferredTheme = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
-    const nextTheme = savedTheme === "dark" || savedTheme === "light" ? savedTheme : preferredTheme;
+    const nextTheme: Theme = savedTheme === "dark" || savedTheme === "light" ? savedTheme : preferredTheme;
 
     document.documentElement.dataset.theme = nextTheme;
     setTheme(nextTheme);
@@ -25,13 +25,13 @@ export default function ThemeToggle() {
 
   return (
     <button
-      className="theme-toggle"
+      className={`theme-toggle${theme === "dark" ? " is-dark" : ""}`}
       type="button"
       onClick={toggleTheme}
       aria-label={`Switch to ${theme === "dark" ? "light" : "dark"} mode`}
       title={`Switch to ${theme === "dark" ? "light" : "dark"} mode`}
     >
-      <span aria-hidden="true">{theme === "dark" ? "☼" : "☾"}</span>
+      <span className="theme-toggle-knob" aria-hidden="true" />
     </button>
   );
 }

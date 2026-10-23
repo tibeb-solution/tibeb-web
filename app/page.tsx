@@ -1,4 +1,5 @@
 import TikTokPlayer from "./tiktok-player";
+import ThemeToggle from "./theme-toggle";
 
 export default function Home() {
   return (
@@ -21,6 +22,7 @@ export default function Home() {
               </div>
               <a className="founders-link" href="/founders">Founders</a>
               <a className="contact-link" href="/contact">Contact Us <span>&rarr;</span></a>
+              <ThemeToggle />
             </nav>
           </header>
 
