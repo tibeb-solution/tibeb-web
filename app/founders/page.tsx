@@ -1,3 +1,5 @@
+import ThemeToggle from "../theme-toggle";
+
 function TibebLogo() {
   return (
     <img className="page-brand-logo" src="/tibeb-portfolio-logo.png" alt="Tibeb Solutions" />
@@ -11,7 +13,7 @@ export default function FoundersPage() {
         <a className="portfolio-brand" href="/" aria-label="Tibeb Solutions home">
           <TibebLogo />
         </a>
-        <div><a href="/">Back to home</a></div>
+        <div className="header-actions"><a href="/">Back to home</a><ThemeToggle /></div>
       </header>
 
       <section className="founders-hero" aria-labelledby="founders-title">

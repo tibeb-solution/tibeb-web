@@ -1,4 +1,5 @@
 import TikTokPlayer from "../../tiktok-player";
+import ThemeToggle from "../../theme-toggle";
 
 export default function SocialMediaWorkPage() {
   return (
@@ -7,7 +8,7 @@ export default function SocialMediaWorkPage() {
         <a className="portfolio-brand" href="/" aria-label="Tibeb Solutions home">
           <img className="page-brand-logo" src="/tibeb-portfolio-logo.png?v=white-cutouts" alt="Tibeb Solutions" />
         </a>
-        <div><a href="/">Back to home</a></div>
+        <div className="header-actions"><a href="/">Back to home</a><ThemeToggle /></div>
       </header>
       <section className="portfolio-content" aria-labelledby="social-work-title">
         <p className="section-label">Selected work / Social media</p>

@@ -1,5 +1,6 @@
 import MakImageCarousel from "./mak-image-carousel";
 import ChickenFarmImageCarousel from "./chicken-farm-image-carousel";
+import ThemeToggle from "../../theme-toggle";
 
 export default function SoftwareWorkPage() {
   return (
@@ -8,7 +9,7 @@ export default function SoftwareWorkPage() {
         <a className="portfolio-brand" href="/" aria-label="Tibeb Solutions home">
           <img className="page-brand-logo" src="/tibeb-portfolio-logo.png?v=white-cutouts" alt="Tibeb Solutions" />
         </a>
-        <div><a href="/">Back to home</a></div>
+        <div className="header-actions"><a href="/">Back to home</a><ThemeToggle /></div>
       </header>
       <section className="portfolio-content" aria-labelledby="software-work-title">
         <p className="section-label">Selected work / Software</p>

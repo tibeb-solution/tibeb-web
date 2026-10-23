@@ -1,3 +1,5 @@
+import ThemeToggle from "../theme-toggle";
+
 export default function PrivacyPage() {
   return (
     <main className="legal-page">
@@ -5,7 +7,10 @@ export default function PrivacyPage() {
         <a className="legal-brand" href="/" aria-label="Tibeb Solutions home">
           <img src="/tibeb-contact-logo.png" alt="Tibeb Solutions" />
         </a>
-        <a className="legal-back-link" href="/">Back to home</a>
+        <div className="header-actions">
+          <a className="legal-back-link" href="/">Back to home</a>
+          <ThemeToggle />
+        </div>
       </header>
 
       <article className="legal-content">

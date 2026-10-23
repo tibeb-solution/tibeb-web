@@ -1,3 +1,5 @@
+import ThemeToggle from "../theme-toggle";
+
 export default function ContactPage() {
   return (
     <main className="contact-page">
@@ -5,7 +7,10 @@ export default function ContactPage() {
         <a className="contact-page-brand" href="/" aria-label="Tibeb Solutions home">
           <img className="page-brand-logo" src="/tibeb-contact-logo.png?v=transparent-cutouts" alt="Tibeb Solutions" />
         </a>
-        <a className="back-home" href="/">&larr; Back to home</a>
+        <div className="header-actions">
+          <a className="back-home" href="/">&larr; Back to home</a>
+          <ThemeToggle />
+        </div>
       </header>
 
       <section className="contact-section" aria-labelledby="contact-title">

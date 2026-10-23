@@ -229,6 +229,7 @@ h1 span { color: var(--primary); display: block; margin-left: 17%; }
 .portfolio-brand { align-items: center; color: var(--dark); display: flex; }
 .page-brand-logo { display: block; height: auto; width: 151px; }
 .portfolio-header > div { display: flex; gap: 20px; }
+.header-actions { align-items: center; display: flex; gap: 20px; }
 .portfolio-header > div a { color: #667068; font-family: "Manrope", sans-serif; font-size: 13px; }
 .portfolio-content { margin: 0 auto; max-width: 1280px; padding: 92px 8% 130px; }
 .portfolio-content .section-label { color: var(--primary); margin: 0 0 19px; }
@@ -383,6 +384,8 @@ html[data-theme="dark"] .service-card li,
 html[data-theme="dark"] .portfolio-features li { background: #34443a; color: #d5e0d4; }
 html[data-theme="dark"] .portfolio-header,
 html[data-theme="dark"] .legal-header { border-color: var(--line); }
+html[data-theme="dark"] .page-brand-logo,
+html[data-theme="dark"] .legal-brand img { content: url("/tibeb-dark-logo.png"); }
 html[data-theme="dark"] .portfolio-header > div a,
 html[data-theme="dark"] .back-home,
 html[data-theme="dark"] .legal-back-link { color: #b1beb3; }
