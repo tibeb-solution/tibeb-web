@@ -80,6 +80,72 @@ export default function SocialMediaWorkPage() {
               </a>
             </div>
           </article>
+          <article className="social-showcase">
+            <div className="social-player">
+              <TikTokPlayer videoId="7699534300273822994" title="Kuncho kids store TikTok video" />
+            </div>
+            <div className="social-showcase-content">
+              <div className="social-profile">
+                <span className="social-profile-mark" aria-hidden="true">K</span>
+                <div>
+                  <p className="social-profile-label">Featured store</p>
+                  <a href="https://www.tiktok.com/@kuncho95" target="_blank" rel="noreferrer">
+                    Kuncho <span aria-hidden="true">↗</span>
+                  </a>
+                </div>
+              </div>
+              <p className="social-type">Kids retail social media</p>
+              <h2>Everything little ones need</h2>
+              <p className="social-description">Content for a kids store offering clothes, bags, and everyday essentials designed to make shopping for children feel easy and enjoyable.</p>
+              <a className="social-profile-link" href="https://www.tiktok.com/@kuncho95" target="_blank" rel="noreferrer">
+                View TikTok profile <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+          <article className="social-showcase">
+            <div className="social-player">
+              <TikTokPlayer videoId="7673201532917091591" title="Madiga Restaurant TikTok video" />
+            </div>
+            <div className="social-showcase-content">
+              <div className="social-profile">
+                <span className="social-profile-mark" aria-hidden="true">MR</span>
+                <div>
+                  <p className="social-profile-label">Featured restaurant</p>
+                  <a href="https://www.tiktok.com/@madiga031" target="_blank" rel="noreferrer">
+                    Madiga Restaurant <span aria-hidden="true">↗</span>
+                  </a>
+                </div>
+              </div>
+              <p className="social-type">Restaurant social media</p>
+              <h2>Good food, worth sharing</h2>
+              <p className="social-description">Short-form content created to showcase Madiga Restaurant&apos;s food, atmosphere, and dining experience while bringing more attention to the brand online.</p>
+              <a className="social-profile-link" href="https://www.tiktok.com/@madiga031" target="_blank" rel="noreferrer">
+                View TikTok profile <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+          <article className="social-showcase">
+            <div className="social-player">
+              <TikTokPlayer videoId="7698067063335570706" title="Mohammed Seid Arabian Majlis and Curtain Store TikTok video" />
+            </div>
+            <div className="social-showcase-content">
+              <div className="social-profile">
+                <span className="social-profile-mark" aria-hidden="true">MA</span>
+                <div>
+                  <p className="social-profile-label">Featured store</p>
+                  <a href="https://www.tiktok.com/@mohseidarbiyanmejlis" target="_blank" rel="noreferrer">
+                    Mohammed Seid Arabian Majlis and Curtain Store <span aria-hidden="true">↗</span>
+                  </a>
+                </div>
+              </div>
+              <p className="social-type">Home interiors social media</p>
+              <h2>Spaces with character</h2>
+              <p className="social-description">Content showcasing Arabian majlis designs, curtains, and interior finishing details to help customers discover the store&apos;s work and style.</p>
+              <a className="social-profile-link" href="https://www.tiktok.com/@mohseidarbiyanmejlis" target="_blank" rel="noreferrer">
+                View TikTok profile <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
         </div>
       </section>
     </main>
