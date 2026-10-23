@@ -180,6 +180,28 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="achievements-section" id="achievements" aria-labelledby="achievements-title">
+        <div className="achievements-heading">
+          <p className="section-label">Achievements</p>
+          <h2 id="achievements-title">Work that keeps moving forward.</h2>
+          <p>Trusted by ambitious businesses and seen by audiences across the platforms that matter.</p>
+        </div>
+        <div className="achievements-grid">
+          <article className="achievement-card">
+            <strong>10+</strong>
+            <span>Clients served</span>
+          </article>
+          <article className="achievement-card">
+            <strong>15+</strong>
+            <span>Projects delivered</span>
+          </article>
+          <article className="achievement-card">
+            <strong>3M+</strong>
+            <span>Social media views</span>
+          </article>
+        </div>
+      </section>
+
       <footer className="site-footer">
         <div className="footer-main">
           <div className="footer-brand">
