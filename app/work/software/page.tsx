@@ -1,3 +1,6 @@
+import MakImageCarousel from "./mak-image-carousel";
+import ChickenFarmImageCarousel from "./chicken-farm-image-carousel";
+
 export default function SoftwareWorkPage() {
   return (
     <main className="portfolio-page">
@@ -47,7 +50,7 @@ export default function SoftwareWorkPage() {
           </article>
           <article className="portfolio-card portfolio-card-standard">
             <div className="portfolio-visual portfolio-visual-image">
-              <img src="/projects/mak-pizzeria-menu.png" alt="Mak Pizzeria digital menu and ordering website" />
+              <MakImageCarousel />
             </div>
             <div className="portfolio-card-content">
               <p>Restaurant / Digital menu & ordering</p>
@@ -81,7 +84,7 @@ export default function SoftwareWorkPage() {
           </article>
           <article className="portfolio-card portfolio-card-standard">
             <div className="portfolio-visual portfolio-visual-image">
-              <img src="/projects/chicken-farm-management.png" alt="Chicken Farm Management System manager login screen" />
+              <ChickenFarmImageCarousel />
             </div>
             <div className="portfolio-card-content">
               <p>Farm operations / Management system</p>
