@@ -1,5 +1,6 @@
 import MakImageCarousel from "./mak-image-carousel";
 import ChickenFarmImageCarousel from "./chicken-farm-image-carousel";
+import AssetCountingImageCarousel from "./asset-counting-image-carousel";
 import ThemeToggle from "../../theme-toggle";
 
 export default function SoftwareWorkPage() {
@@ -119,7 +120,7 @@ export default function SoftwareWorkPage() {
           </article>
           <article className="portfolio-card portfolio-card-standard">
             <div className="portfolio-visual portfolio-visual-image">
-              <img src="/projects/asset-counting.png" alt="Asset Counting restaurant asset management login screen" />
+              <AssetCountingImageCarousel />
             </div>
             <div className="portfolio-card-content">
               <p>Restaurant operations / Asset management</p>
