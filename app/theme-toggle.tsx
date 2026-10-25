@@ -10,7 +10,13 @@ export default function ThemeToggle() {
   useEffect(() => {
     const savedTheme = window.localStorage.getItem("tibeb-theme");
     const preferredTheme = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
-    const nextTheme: Theme = savedTheme === "dark" || savedTheme === "light" ? savedTheme : preferredTheme;
+    const initializedTheme = document.documentElement.dataset.theme;
+    const nextTheme: Theme =
+      initializedTheme === "dark" || initializedTheme === "light"
+        ? initializedTheme
+        : savedTheme === "dark" || savedTheme === "light"
+          ? savedTheme
+          : preferredTheme;
 
     document.documentElement.dataset.theme = nextTheme;
     setTheme(nextTheme);
