@@ -33,6 +33,7 @@ html[data-theme="dark"] {
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
 html { font-size: 100%; }
+html:not([data-theme]) body { visibility: hidden; }
 body {
   background: var(--surface);
   color: var(--text);
@@ -253,9 +254,12 @@ h1 span { color: var(--primary); display: block; margin-left: 17%; }
 .portfolio-card-standard .portfolio-card-content { padding-top: 27px; }
 .portfolio-visual-image { align-items: center; background: #dfeae1; overflow: hidden; padding: clamp(20px, 4vw, 48px); }
 .portfolio-visual-image img { border-radius: 10px; box-shadow: 0 20px 35px rgba(23,34,30,.16); display: block; height: auto; max-width: 100%; object-fit: contain; }
-.portfolio-image-carousel { height: 100%; position: relative; width: 100%; }
-.portfolio-image-carousel img { left: 0; opacity: 0; position: absolute; top: 0; transition: opacity .6s ease; width: 100%; }
-.portfolio-image-carousel img.is-active { opacity: 1; position: relative; }
+.portfolio-image-carousel { display: grid; height: 100%; position: relative; width: 100%; }
+.portfolio-image-carousel img { grid-area: 1 / 1; opacity: 0; position: relative; transition: opacity 1s ease-in-out; width: 100%; z-index: 0; }
+.portfolio-image-carousel img.is-active { opacity: 1; z-index: 1; }
+@media (prefers-reduced-motion: reduce) {
+  .portfolio-image-carousel img { transition: none; }
+}
 .portfolio-card-content { align-self: center; padding: 34px 30px 38px; }
 .portfolio-card-content > p, .portfolio-card-content h2, .portfolio-card-content > span { margin-left: 0; margin-right: 0; }
 .portfolio-card-content h2 { font-size: clamp(28px, 3vw, 42px); letter-spacing: -.06em; }
