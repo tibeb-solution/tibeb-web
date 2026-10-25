@@ -284,10 +284,6 @@ h1 span { color: var(--primary); display: block; margin-left: 17%; }
 .founders-principles h2 { font-size: clamp(38px, 6vw, 74px); letter-spacing: -.07em; line-height: .95; margin: 0 auto 34px; max-width: 760px; }
 .founders-principles .button { margin-top: 4px; }
 .button-dark { background: var(--primary); color: var(--dark); }
-.portfolio-project-actions { align-items: center; display: flex; flex-wrap: wrap; gap: 18px; margin-top: 22px; }
-.portfolio-project-actions .portfolio-status { color: #728178; }
-.portfolio-project-actions a { border-bottom: 1px solid var(--primary); color: var(--dark); font-size: 12px; padding-bottom: 5px; }
-.portfolio-project-actions a span { color: var(--primary); margin-left: 5px; }
 .social-showcase { background: #111613; border: 1px solid rgba(17,19,12,.1); border-radius: 16px; color: var(--cream); display: grid; gap: clamp(28px, 6vw, 85px); grid-column: 1 / -1; grid-template-columns: minmax(240px, .75fr) minmax(280px, 1.25fr); overflow: hidden; padding: clamp(24px, 4vw, 48px); }
 .social-player { align-items: center; background: #050706; border-radius: 12px; display: flex; justify-content: center; margin: 0 auto; max-width: 390px; overflow: hidden; width: 100%; }
 .social-player .tiktok-player-shell { min-height: 100%; }
@@ -410,8 +406,7 @@ html[data-theme="dark"] .footer-title { color: var(--cream); }
 html[data-theme="dark"] .footer-contact-links a { color: #aab8ac; }
 html[data-theme="dark"] .footer-bottom,
 html[data-theme="dark"] .legal-content section { border-color: var(--line); }
-html[data-theme="dark"] .legal-content a,
-html[data-theme="dark"] .portfolio-project-actions a { color: var(--cream); }
+html[data-theme="dark"] .legal-content a { color: var(--cream); }
 html[data-theme="dark"] .portfolio-details { border-color: var(--line); }
 html[data-theme="dark"] .portfolio-details summary { color: var(--cream); }
 html[data-theme="dark"] .portfolio-details-content { border-color: var(--line); }

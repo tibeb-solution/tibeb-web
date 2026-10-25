@@ -132,10 +132,6 @@ export default function SoftwareWorkPage() {
                 <li>User account control</li>
                 <li>Admin workspace</li>
               </ul>
-              <div className="portfolio-project-actions">
-                <span className="portfolio-status">Live project</span>
-                <a href="https://asset-tracking-system-sdul.vercel.app/" target="_blank" rel="noreferrer">View live system <span aria-hidden="true">↗</span></a>
-              </div>
             </div>
             <details className="portfolio-details">
               <summary>Read more <span aria-hidden="true">+</span></summary>
