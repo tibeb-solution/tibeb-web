@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Script from "next/script";
+import CursorGlow from "./cursor-glow";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -32,6 +33,7 @@ export default function RootLayout({
         </Script>
       </head>
       <body>
+        <CursorGlow />
         {children}
       </body>
     </html>
