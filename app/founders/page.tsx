@@ -31,7 +31,7 @@ export default function FoundersPage() {
           <div className="founder-mark" aria-hidden="true">AA</div>
           <p className="section-label">Founder</p>
           <h2>Amanuel Alemu</h2>
-          <p className="founder-role">Software Engineering Student at AASTU</p>
+          <p className="founder-role">Software Engineer</p>
           <p>
             Amanuel brings a product-minded approach to building software
             systems that solve real operational problems and help businesses
@@ -42,7 +42,7 @@ export default function FoundersPage() {
           <div className="founder-mark founder-mark-alt" aria-hidden="true">MS</div>
           <p className="section-label">Founder</p>
           <h2>Muaz Siraj</h2>
-          <p className="founder-role">Software Engineering Student at AAU</p>
+          <p className="founder-role">Software Engineer</p>
           <p>
             Muaz combines technical thinking with a strong eye for useful,
             accessible digital experiences that make everyday work easier for
