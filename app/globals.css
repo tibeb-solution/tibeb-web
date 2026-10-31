@@ -44,6 +44,21 @@ body {
 }
 html[data-theme="dark"] body { background: var(--background); }
 html[data-theme="dark"] .hero-card::after { background: var(--background); }
+.cursor-glow {
+  background: radial-gradient(circle, rgba(41,54,46,.58) 0%, rgba(41,54,46,.3) 34%, transparent 72%);
+  border-radius: 50%;
+  height: 190px;
+  left: -95px;
+  opacity: 0;
+  pointer-events: none;
+  position: fixed;
+  top: -95px;
+  transform: translate3d(-200px, -200px, 0);
+  transition: opacity .25s ease, transform .14s ease-out;
+  width: 190px;
+  z-index: 9999;
+}
+html[data-theme="dark"] .cursor-glow.is-visible { opacity: 1; }
 a { color: inherit; text-decoration: none; }
 h1, h2, h3, h4, h5 { font-family: "Manrope", sans-serif; font-weight: 700; }
 h1 { font-size: 4.210rem; }
