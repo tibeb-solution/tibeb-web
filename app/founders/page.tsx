@@ -1,8 +1,8 @@
 import ThemeToggle from "../theme-toggle";
 
-function TibebLogo() {
+function RadiceLogo() {
   return (
-    <img className="page-brand-logo" src="/tibeb-portfolio-logo.png" alt="Tibeb Solutions" />
+    <img className="page-brand-logo" src="/radice-portfolio-logo.png" alt="Radice Solutions" />
   );
 }
 
@@ -10,23 +10,23 @@ export default function FoundersPage() {
   return (
     <main className="founders-page">
       <header className="portfolio-header">
-        <a className="portfolio-brand" href="/" aria-label="Tibeb Solutions home">
-          <TibebLogo />
+        <a className="portfolio-brand" href="/" aria-label="Radice Solutions home">
+          <RadiceLogo />
         </a>
         <div className="header-actions"><a href="/">Back to home</a><ThemeToggle /></div>
       </header>
 
       <section className="founders-hero" aria-labelledby="founders-title">
-        <p className="section-label">The people behind Tibeb</p>
+        <p className="section-label">The people behind Radice</p>
         <h1 id="founders-title">Built by people who care about the details.</h1>
         <p>
-          Tibeb Solutions was founded by two software engineering students who
+          Radice Solutions was founded by two software engineering students who
           believe thoughtful technology should make businesses clearer,
           stronger, and easier to grow.
         </p>
       </section>
 
-      <section className="founders-grid" aria-label="Tibeb Solutions founders">
+      <section className="founders-grid" aria-label="Radice Solutions founders">
         <article className="founder-card">
           <div className="founder-mark" aria-hidden="true">AA</div>
           <p className="section-label">Founder</p>

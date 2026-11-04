@@ -4,8 +4,8 @@ export default function TermsPage() {
   return (
     <main className="legal-page">
       <header className="legal-header">
-        <a className="legal-brand" href="/" aria-label="Tibeb Solutions home">
-          <img src="/tibeb-contact-logo.png" alt="Tibeb Solutions" />
+        <a className="legal-brand" href="/" aria-label="Radice Solutions home">
+          <img src="/radice-contact-logo.png" alt="Radice Solutions" />
         </a>
         <div className="header-actions">
           <a className="legal-back-link" href="/">Back to home</a>
@@ -16,7 +16,7 @@ export default function TermsPage() {
       <article className="legal-content">
         <p className="section-label">Terms of service</p>
         <h1>Clear expectations, better work.</h1>
-        <p className="legal-intro">These terms describe the general basis for using the Tibeb Solutions website and engaging us for digital services.</p>
+        <p className="legal-intro">These terms describe the general basis for using the Radice Solutions website and engaging us for digital services.</p>
 
         <section>
           <h2>Using this website</h2>
@@ -32,11 +32,11 @@ export default function TermsPage() {
         </section>
         <section>
           <h2>Intellectual property</h2>
-          <p>Unless a written project agreement says otherwise, Tibeb Solutions retains rights to its pre-existing tools, methods, and reusable materials. Final ownership and usage rights for project deliverables follow the agreement for that project.</p>
+          <p>Unless a written project agreement says otherwise, Radice Solutions retains rights to its pre-existing tools, methods, and reusable materials. Final ownership and usage rights for project deliverables follow the agreement for that project.</p>
         </section>
         <section>
           <h2>Contact</h2>
-          <p>Questions about these terms can be sent to <a href="mailto:tibebsolution55@gmail.com">tibebsolution55@gmail.com</a>.</p>
+          <p>Questions about these terms can be sent to <a href="mailto:radicesolution55@gmail.com">radicesolution55@gmail.com</a>.</p>
         </section>
         <p className="legal-updated">Last updated: October 2026</p>
       </article>

@@ -7,8 +7,8 @@ export default function SoftwareWorkPage() {
   return (
     <main className="portfolio-page">
       <header className="portfolio-header">
-        <a className="portfolio-brand" href="/" aria-label="Tibeb Solutions home">
-          <img className="page-brand-logo" src="/tibeb-portfolio-logo.png?v=white-cutouts" alt="Tibeb Solutions" />
+        <a className="portfolio-brand" href="/" aria-label="Radice Solutions home">
+          <img className="page-brand-logo" src="/radice-portfolio-logo.png?v=white-cutouts" alt="Radice Solutions" />
         </a>
         <div className="header-actions"><a href="/">Back to home</a><ThemeToggle /></div>
       </header>

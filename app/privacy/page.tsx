@@ -4,8 +4,8 @@ export default function PrivacyPage() {
   return (
     <main className="legal-page">
       <header className="legal-header">
-        <a className="legal-brand" href="/" aria-label="Tibeb Solutions home">
-          <img src="/tibeb-contact-logo.png" alt="Tibeb Solutions" />
+        <a className="legal-brand" href="/" aria-label="Radice Solutions home">
+          <img src="/radice-contact-logo.png" alt="Radice Solutions" />
         </a>
         <div className="header-actions">
           <a className="legal-back-link" href="/">Back to home</a>
@@ -16,7 +16,7 @@ export default function PrivacyPage() {
       <article className="legal-content">
         <p className="section-label">Privacy policy</p>
         <h1>Your privacy matters.</h1>
-        <p className="legal-intro">This policy explains how Tibeb Solutions handles information shared through this website and our services.</p>
+        <p className="legal-intro">This policy explains how Radice Solutions handles information shared through this website and our services.</p>
 
         <section>
           <h2>Information we receive</h2>
@@ -32,7 +32,7 @@ export default function PrivacyPage() {
         </section>
         <section>
           <h2>Contact us</h2>
-          <p>If you have questions about this policy or want to update information you have shared, email <a href="mailto:tibebsolution55@gmail.com">tibebsolution55@gmail.com</a>.</p>
+          <p>If you have questions about this policy or want to update information you have shared, email <a href="mailto:radicesolution55@gmail.com">radicesolution55@gmail.com</a>.</p>
         </section>
         <p className="legal-updated">Last updated: October 2026</p>
       </article>
