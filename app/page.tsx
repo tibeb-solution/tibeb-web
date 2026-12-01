@@ -1,5 +1,5 @@
 import TikTokPlayer from "./tiktok-player";
-import ThemeToggle from "./theme-toggle";
+import SiteMenu from "./site-menu";
 import AchievementStats from "./achievement-stats";
 
 export default function Home() {
@@ -8,8 +8,8 @@ export default function Home() {
       <section className="hero" id="home">
         <div className="hero-card">
           <header className="site-header">
-            <a className="brand" href="#home" aria-label="Radice Solutions home">
-              <img className="brand-logo" src="/radice-logo.png" alt="Radice Solutions" />
+            <a className="brand" href="#home" aria-label="Tibeb home">
+              <img className="brand-logo" src="/tibeb-logo.png" alt="Tibeb" />
             </a>
             <nav aria-label="Main navigation">
               <a href="#about">About</a>
@@ -22,27 +22,8 @@ export default function Home() {
                 </div>
               </div>
               <a className="founders-link" href="/founders">Founders</a>
-              <details className="mobile-nav-menu">
-                <summary aria-label="Open navigation menu">
-                  <span className="menu-icon" aria-hidden="true">
-                    <span />
-                    <span />
-                    <span />
-                    <span />
-                  </span>
-                  <span className="sr-only">Menu</span>
-                </summary>
-                <div className="mobile-nav-dropdown">
-                  <a href="#about">About</a>
-                  <a href="#services">Services</a>
-                  <a href="/work/software">Software Development</a>
-                  <a href="/work/social-media">Social Media</a>
-                  <a href="/founders">Founders</a>
-                  <a className="mobile-contact-link" href="/contact">Contact Us <span aria-hidden="true">&rarr;</span></a>
-                </div>
-              </details>
               <a className="contact-link" href="/contact">Contact Us <span>&rarr;</span></a>
-              <ThemeToggle />
+              <SiteMenu />
             </nav>
           </header>
 
@@ -68,7 +49,7 @@ export default function Home() {
         <div className="intro-grid">
           <div className="about-copy">
             <h2>
-              Radice Solutions builds software and digital systems with a
+              Tibeb builds software and digital systems with a
               premium product mindset.
             </h2>
             <p>
@@ -214,13 +195,13 @@ export default function Home() {
           <div className="footer-brand">
             <p className="footer-title footer-brand-title">
               <span className="footer-brand-icon-wrap" aria-hidden="true">
-                <img className="footer-brand-icon" src="/radice-footer-icon.png" alt="" />
+                <img className="footer-brand-icon" src="/tibeb-footer-icon.png" alt="" />
               </span>
-              <span>Radice Solutions</span>
+              <span>Tibeb</span>
             </p>
             <p>We build premium software systems and content pipelines that help businesses grow with clarity, consistency, and trust.</p>
             <div className="footer-contact-links">
-              <a href="mailto:radicesolution55@gmail.com">radicesolution55@gmail.com</a>
+              <a href="mailto:tibebsolution55@gmail.com">tibebsolution55@gmail.com</a>
               <a href="tel:+251989992130">+251989992130</a>
               <a href="tel:+251902643509">+251902643509</a>
             </div>
@@ -236,7 +217,7 @@ export default function Home() {
           </div>
         </div>
         <div className="footer-bottom">
-          <span>Copyright &copy; 2026 Radice Solutions. All rights reserved.</span>
+          <span>Copyright &copy; 2026 Tibeb. All rights reserved.</span>
           <div><a href="/privacy">Privacy Policy</a><a href="/terms">Terms</a></div>
         </div>
       </footer>

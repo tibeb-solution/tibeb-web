@@ -1,16 +1,16 @@
 import MakImageCarousel from "./mak-image-carousel";
 import ChickenFarmImageCarousel from "./chicken-farm-image-carousel";
 import AssetCountingImageCarousel from "./asset-counting-image-carousel";
-import ThemeToggle from "../../theme-toggle";
+import SiteMenu from "../../site-menu";
 
 export default function SoftwareWorkPage() {
   return (
     <main className="portfolio-page">
       <header className="portfolio-header">
-        <a className="portfolio-brand" href="/" aria-label="Radice Solutions home">
-          <img className="page-brand-logo" src="/radice-portfolio-logo.png?v=white-cutouts" alt="Radice Solutions" />
+        <a className="portfolio-brand" href="/" aria-label="Tibeb home">
+          <img className="page-brand-logo" src="/tibeb-portfolio-logo.png?v=white-cutouts" alt="Tibeb" />
         </a>
-        <div className="header-actions"><a href="/">Back to home</a><ThemeToggle /></div>
+        <div className="header-actions"><a href="/">Back to home</a><SiteMenu /></div>
       </header>
       <section className="portfolio-content" aria-labelledby="software-work-title">
         <p className="section-label">Selected work / Software</p>

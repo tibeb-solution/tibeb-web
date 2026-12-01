@@ -4,9 +4,9 @@ import CursorGlow from "./cursor-glow";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Radice Solutions | Digital experiences that move people",
+  title: "Tibeb | Digital experiences that move people",
   description:
-    "Radice Solutions builds thoughtful websites, digital products, and social media strategies for ambitious brands.",
+    "Tibeb builds thoughtful websites, digital products, and social media strategies for ambitious brands.",
   icons: {
     icon: "/favicon.png"
   }
@@ -23,7 +23,7 @@ export default function RootLayout({
         <Script id="theme-initializer" strategy="beforeInteractive">
           {`(() => {
   try {
-    const savedTheme = window.localStorage.getItem("radice-theme");
+    const savedTheme = window.localStorage.getItem("tibeb-theme");
     const preferredTheme = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
     document.documentElement.dataset.theme = savedTheme === "dark" || savedTheme === "light" ? savedTheme : preferredTheme;
   } catch {
