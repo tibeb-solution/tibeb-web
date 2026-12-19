@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Script from "next/script";
+import { Analytics } from "@vercel/analytics/next";
 import CursorGlow from "./cursor-glow";
 import "./globals.css";
 
@@ -35,6 +36,7 @@ export default function RootLayout({
       <body>
         <CursorGlow />
         {children}
+        <Analytics />
       </body>
     </html>
   );
